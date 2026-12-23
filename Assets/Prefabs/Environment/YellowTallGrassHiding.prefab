@@ -1,0 +1,339 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &7956338993859111626
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4298427378428907256}
+  - component: {fileID: 7483034890932871272}
+  m_Layer: 0
+  m_Name: HidingZone
+  m_TagString: HidingZone
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4298427378428907256
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7956338993859111626}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0.038, y: 0, z: 0.001}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 768367969081801095}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!65 &7483034890932871272
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7956338993859111626}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.2, y: 0.5, z: 0.2}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!1 &8349551784432866866
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 768367969081801095}
+  m_Layer: 0
+  m_Name: YellowTallGrassHiding
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &768367969081801095
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8349551784432866866}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0.309, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 6963077037378376396}
+  - {fileID: 1444712939246378453}
+  - {fileID: 7264513205735458394}
+  - {fileID: 28348012263489994}
+  - {fileID: 4298427378428907256}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &2482502460175040200
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 768367969081801095}
+    m_Modifications:
+    - target: {fileID: 2456476687908077314, guid: 97a9a09199042944988f72167a8db57e, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.47
+      objectReference: {fileID: 0}
+    - target: {fileID: 2456476687908077314, guid: 97a9a09199042944988f72167a8db57e, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2456476687908077314, guid: 97a9a09199042944988f72167a8db57e, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -0.019
+      objectReference: {fileID: 0}
+    - target: {fileID: 2456476687908077314, guid: 97a9a09199042944988f72167a8db57e, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2456476687908077314, guid: 97a9a09199042944988f72167a8db57e, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.00000003774895
+      objectReference: {fileID: 0}
+    - target: {fileID: 2456476687908077314, guid: 97a9a09199042944988f72167a8db57e, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2456476687908077314, guid: 97a9a09199042944988f72167a8db57e, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2456476687908077314, guid: 97a9a09199042944988f72167a8db57e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2456476687908077314, guid: 97a9a09199042944988f72167a8db57e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2456476687908077314, guid: 97a9a09199042944988f72167a8db57e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2980529890261575096, guid: 97a9a09199042944988f72167a8db57e, type: 3}
+      propertyPath: m_Name
+      value: YellowTallGrass (2)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 97a9a09199042944988f72167a8db57e, type: 3}
+--- !u!4 &28348012263489994 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 2456476687908077314, guid: 97a9a09199042944988f72167a8db57e, type: 3}
+  m_PrefabInstance: {fileID: 2482502460175040200}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &3898866358816416471
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 768367969081801095}
+    m_Modifications:
+    - target: {fileID: 2456476687908077314, guid: 97a9a09199042944988f72167a8db57e, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0.045
+      objectReference: {fileID: 0}
+    - target: {fileID: 2456476687908077314, guid: 97a9a09199042944988f72167a8db57e, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2456476687908077314, guid: 97a9a09199042944988f72167a8db57e, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.488
+      objectReference: {fileID: 0}
+    - target: {fileID: 2456476687908077314, guid: 97a9a09199042944988f72167a8db57e, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2456476687908077314, guid: 97a9a09199042944988f72167a8db57e, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.00000003774895
+      objectReference: {fileID: 0}
+    - target: {fileID: 2456476687908077314, guid: 97a9a09199042944988f72167a8db57e, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2456476687908077314, guid: 97a9a09199042944988f72167a8db57e, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2456476687908077314, guid: 97a9a09199042944988f72167a8db57e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2456476687908077314, guid: 97a9a09199042944988f72167a8db57e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2456476687908077314, guid: 97a9a09199042944988f72167a8db57e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2980529890261575096, guid: 97a9a09199042944988f72167a8db57e, type: 3}
+      propertyPath: m_Name
+      value: YellowTallGrass (1)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 97a9a09199042944988f72167a8db57e, type: 3}
+--- !u!4 &1444712939246378453 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 2456476687908077314, guid: 97a9a09199042944988f72167a8db57e, type: 3}
+  m_PrefabInstance: {fileID: 3898866358816416471}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &4807303586106568142
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 768367969081801095}
+    m_Modifications:
+    - target: {fileID: 2456476687908077314, guid: 97a9a09199042944988f72167a8db57e, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0.555
+      objectReference: {fileID: 0}
+    - target: {fileID: 2456476687908077314, guid: 97a9a09199042944988f72167a8db57e, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2456476687908077314, guid: 97a9a09199042944988f72167a8db57e, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -0.024
+      objectReference: {fileID: 0}
+    - target: {fileID: 2456476687908077314, guid: 97a9a09199042944988f72167a8db57e, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2456476687908077314, guid: 97a9a09199042944988f72167a8db57e, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.00000003774895
+      objectReference: {fileID: 0}
+    - target: {fileID: 2456476687908077314, guid: 97a9a09199042944988f72167a8db57e, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2456476687908077314, guid: 97a9a09199042944988f72167a8db57e, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2456476687908077314, guid: 97a9a09199042944988f72167a8db57e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2456476687908077314, guid: 97a9a09199042944988f72167a8db57e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2456476687908077314, guid: 97a9a09199042944988f72167a8db57e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2980529890261575096, guid: 97a9a09199042944988f72167a8db57e, type: 3}
+      propertyPath: m_Name
+      value: YellowTallGrass
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 97a9a09199042944988f72167a8db57e, type: 3}
+--- !u!4 &6963077037378376396 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 2456476687908077314, guid: 97a9a09199042944988f72167a8db57e, type: 3}
+  m_PrefabInstance: {fileID: 4807303586106568142}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &5100208714837064024
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 768367969081801095}
+    m_Modifications:
+    - target: {fileID: 2456476687908077314, guid: 97a9a09199042944988f72167a8db57e, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0.045
+      objectReference: {fileID: 0}
+    - target: {fileID: 2456476687908077314, guid: 97a9a09199042944988f72167a8db57e, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2456476687908077314, guid: 97a9a09199042944988f72167a8db57e, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -0.515
+      objectReference: {fileID: 0}
+    - target: {fileID: 2456476687908077314, guid: 97a9a09199042944988f72167a8db57e, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2456476687908077314, guid: 97a9a09199042944988f72167a8db57e, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.00000003774895
+      objectReference: {fileID: 0}
+    - target: {fileID: 2456476687908077314, guid: 97a9a09199042944988f72167a8db57e, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2456476687908077314, guid: 97a9a09199042944988f72167a8db57e, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2456476687908077314, guid: 97a9a09199042944988f72167a8db57e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2456476687908077314, guid: 97a9a09199042944988f72167a8db57e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2456476687908077314, guid: 97a9a09199042944988f72167a8db57e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2980529890261575096, guid: 97a9a09199042944988f72167a8db57e, type: 3}
+      propertyPath: m_Name
+      value: YellowTallGrass (3)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 97a9a09199042944988f72167a8db57e, type: 3}
+--- !u!4 &7264513205735458394 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 2456476687908077314, guid: 97a9a09199042944988f72167a8db57e, type: 3}
+  m_PrefabInstance: {fileID: 5100208714837064024}
+  m_PrefabAsset: {fileID: 0}
